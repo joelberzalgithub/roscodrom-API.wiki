@@ -3,35 +3,35 @@
 ## MongoDB Collections Preview
 
 ### Users
-- userId
-- nickname
-- email
-- phoneNumber
-- avatar
+- **userId**: Unique identifier for users.
+- **nickname**: User's display name.
+- **email**: User's email address.
+- **phoneNumber**: User's phone number.
+- **avatar**: URL or file path to user's avatar image.
 
 ### Dictionaries
-- dictionaryId
-- language
-- words
+- **dictionaryId**: Unique identifier for dictionaries.
+- **language**: Language of the dictionary.
+- **words**: Array of words contained in the dictionary.
 
 ### Matches
-- matchId
-- dictionaryId
-- letters
-- words
-- userScores
-- startDate
-- endDate
+- **matchId**: Unique identifier for matches.
+- **dictionaryId**: Identifier referencing the dictionary used in the match.
+- **letters**: Array of letters used in the match.
+- **words**: Array of words formed during the match.
+- **userScores**: Object containing user scores in the match.
+- **startDate**: Date and time when the match started.
+- **endDate**: Date and time when the match ended.
 
 ### Actions
-- actionId
-- actionTypeId
-- userId
-- matchId
-- timestamp
-- actionData
+- **actionId**: Unique identifier for actions.
+- **actionTypeId**: Identifier referencing the type of action performed.
+- **userId**: Identifier referencing the user who performed the action.
+- **matchId**: Identifier referencing the match associated with the action.
+- **timestamp**: Date and time when the action occurred.
+- **actionData**: Additional data related to the action.
 
 ### Action Types
-- actionTypeId
-- name
-- description
+- **actionTypeId**: Unique identifier for action types.
+- **name**: Name of the action type.
+- **description**: Description of the action type.
