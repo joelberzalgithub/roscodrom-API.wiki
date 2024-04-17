@@ -1,9 +1,5 @@
 # Data Persistence
 
-In order to persist our application data, we use an embedded MongoDB Docker container.
-
-***
-
 ## MongoDB collections preview
 
 ### Users
