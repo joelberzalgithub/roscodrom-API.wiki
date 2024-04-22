@@ -9,7 +9,7 @@ Follow's the following structure:
 ![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/2c7606c5-9890-4fbb-a984-a672227fc1e6)
 
 Where:
-- **avaatar**: Is the user's avatar image in base64.
+- **avatar**: Is the user's avatar image in base64.
 - **api_key**: The user's key to interact with the API.
 - **uuid**: The user's unique identifier.
 
