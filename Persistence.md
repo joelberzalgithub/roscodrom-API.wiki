@@ -28,19 +28,22 @@ This is the collection that stores each match data.
 ![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/cea96fd1-19d0-44d1-a777-31bc356559fd)
 
 Where:
-- **userScores**: Array containing the scores each of the players obtained during the match
+- **userScores**: Array containing the scores each of the players obtained during the match.
 - **startDate**: The timestamp when the match started.
 - **endDate**: The timestamp when the match ended.
 
 ***
 
 ### Actions
-- **actionId**: Unique identifier for actions.
-- **actionTypeId**: Identifier referencing the type of action performed.
-- **userId**: Identifier referencing the user who performed the action.
-- **matchId**: Identifier referencing the match associated with the action.
-- **timestamp**: Date and time when the action occurred.
-- **actionData**: Additional data related to the action.
+Stores information about each of the API related actions done by a user.
+
+![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/13362e77-017c-4216-91f7-6af7d9c13529)
+
+Where:
+- **actionType**: References the actionTypes collection, which stores detailed information about each of the actions that can be done using this API.
+- **actionData**: Contains relevant information about the action when needed.
+
+***
 
 ### Action Types
 - **actionTypeId**: Unique identifier for action types.
