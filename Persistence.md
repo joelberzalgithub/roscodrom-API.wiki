@@ -3,6 +3,7 @@
 ## MongoDB Collections Preview
 
 ### Users
+This collection stores registered user's data.
 - **userId**: Unique identifier for users.
 - **nickname**: User's display name.
 - **email**: User's email address.
@@ -13,7 +14,7 @@
 - **dictionaryId**: Unique identifier for dictionaries.
 - **language**: Language of the dictionary.
 - **words**: Array of words contained in the dictionary.
-
+![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/2c7606c5-9890-4fbb-a984-a672227fc1e6)
 ### Matches
 - **matchId**: Unique identifier for matches.
 - **dictionaryId**: Identifier referencing the dictionary used in the match.
