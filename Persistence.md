@@ -13,10 +13,15 @@ Where:
 - **api_key**: The user's key to interact with the API.
 - **uuid**: The user's unique identifier.
 
+***
+
 ### Dictionaries
-- **dictionaryId**: Unique identifier for dictionaries.
-- **language**: Language of the dictionary.
-- **words**: Array of words contained in the dictionary.
+This is the collection that stores the different language dictionaries.
+
+![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/5cec9d33-18f4-4ab5-863f-fcc800f46a93)
+
+***
+
 ### Matches
 - **matchId**: Unique identifier for matches.
 - **dictionaryId**: Identifier referencing the dictionary used in the match.
