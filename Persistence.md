@@ -9,6 +9,7 @@ This collection stores registered user's data.
 - **email**: User's email address.
 - **phoneNumber**: User's phone number.
 - **avatar**: URL or file path to user's avatar image.
+
 ![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/2c7606c5-9890-4fbb-a984-a672227fc1e6)
 
 ### Dictionaries
