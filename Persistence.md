@@ -27,6 +27,11 @@ This is the collection that stores each match data.
 
 ![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/cea96fd1-19d0-44d1-a777-31bc356559fd)
 
+Where:
+- **userScores**: Array containing the scores each of the players obtained during the match
+- **startDate**: The timestamp when the match started.
+- **endDate**: The timestamp when the match ended.
+
 ***
 
 ### Actions
