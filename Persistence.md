@@ -23,13 +23,11 @@ This is the collection that stores the different language dictionaries.
 ***
 
 ### Matches
-- **matchId**: Unique identifier for matches.
-- **dictionaryId**: Identifier referencing the dictionary used in the match.
-- **letters**: Array of letters used in the match.
-- **words**: Array of words formed during the match.
-- **userScores**: Object containing user scores in the match.
-- **startDate**: Date and time when the match started.
-- **endDate**: Date and time when the match ended.
+This is the collection that stores each match data.
+
+![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/cea96fd1-19d0-44d1-a777-31bc356559fd)
+
+***
 
 ### Actions
 - **actionId**: Unique identifier for actions.
