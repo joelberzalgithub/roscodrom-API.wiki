@@ -46,6 +46,8 @@ Where:
 ***
 
 ### Action Types
-- **actionTypeId**: Unique identifier for action types.
-- **name**: Name of the action type.
-- **description**: Description of the action type.
+Defines each of the actions the user's can perform using this API.
+
+![image](https://github.com/joelberzalgithub/roscodrom-API/assets/145363069/d97ed7a3-0126-488f-ac80-09913e08da35)
+
+***
